@@ -2409,7 +2409,7 @@ button, .cta-btn {
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
 }
-.queen-img { width: 100%; height: 100%; object-fit: cover; }
+.queen-img { width: 100%; height: 100%; object-fit: cover; object-position: right center; }
 .queen-fallback { display: none; flex-direction: column; align-items: center; gap: 6px; padding: 12px; text-align: center; }
 
 .finale-text { display: flex; flex-direction: column; gap: 14px; flex: 1; }
